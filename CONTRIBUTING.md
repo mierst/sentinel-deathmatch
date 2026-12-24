@@ -120,3 +120,11 @@ it. Do not submit code copied from other mods regardless of their license -
 this project is clean-room by policy: formats and protocols may be
 interoperated with; other people's code may not be copied. Credit prior art
 in `docs/CREDITS.md` when a design idea is learned from a readable source.
+
+## Architecture review
+
+Keep round rules and scoring on the server. Reuse existing hooks. Keep HUD updates bounded and test late join, round reset and teardown. Explain any new player download or dependency and verify behavior without optional integrations.
+
+For gameplay, dependency or lifecycle changes, plan before implementation. Identify who can commit changes, what can be reused, which code must run on players' machines and how operators verify requirements and readiness. Define active and disabled work budgets, interruption recovery and rollback.
+
+At review, record evidence for the exact revision. Check rejected requests, missing or incompatible dependencies, cleanup after disable and recovery after interruption where applicable. Explain exclusions and flag untested paths. Keep existing project gates.
