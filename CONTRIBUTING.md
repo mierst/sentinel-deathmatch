@@ -125,6 +125,6 @@ in `docs/CREDITS.md` when a design idea is learned from a readable source.
 
 Keep round rules and scoring on the server. Reuse existing hooks. Keep HUD updates bounded and test late join, round reset and teardown. Explain any new player download or dependency and verify behavior without optional integrations.
 
-For gameplay, dependency or lifecycle changes, plan before implementation. Identify who can commit changes, what can be reused, which code must run on players' machines and how operators verify requirements and readiness. Define active and disabled work budgets, interruption recovery and rollback.
+For behavior, performance, dependency or lifecycle changes, plan before implementation. Use these local criteria for standalone review. Keep the decision and verification evidence understandable without external project access. Identify who can commit changes, what can be reused, which code must run on players' machines and how operators verify requirements and readiness. Define active and disabled work budgets, interruption recovery and rollback.
 
 At review, record evidence for the exact revision. Check rejected requests, missing or incompatible dependencies, cleanup after disable and recovery after interruption where applicable. Explain exclusions and flag untested paths. Keep existing project gates.
